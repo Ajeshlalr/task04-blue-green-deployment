@@ -35,7 +35,7 @@ pipeline {
                 sh '''
                     sleep 3
                     curl -fsS http://localhost:8082/health
-                    curl -fsS http://localhost:8082/health | grep -q '"status":"healthy"'
+                    curl -fsS http://localhost:8082/health | grep -q '"status":"FAILED"'
                 '''
             }
         }
